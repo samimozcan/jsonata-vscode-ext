@@ -1,21 +1,43 @@
 {
   "name": "vscode-jsonata",
   "displayName": "JSONata",
-  "description": "JSONata language support with syntax highlighting and light theme",
+  "description": "JSONata language support with syntax highlighting and error detection",
   "version": "0.0.1",
   "publisher": "your-name",
   "engines": {
     "vscode": "^1.80.0"
   },
   "categories": [
-    "Languages"
+    "Programming Languages"
   ],
+  "activationEvents": [
+    "onLanguage:jsonata"
+  ],
+  "main": "./out/extension.js",
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "dependencies": {
+    "jsonata": "^2.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.0.0"
+  },
   "contributes": {
     "languages": [
       {
         "id": "jsonata",
-        "aliases": ["JSONata", "jsonata"],
-        "extensions": [".jsonata"],
+        "aliases": [
+          "JSONata",
+          "jsonata"
+        ],
+        "extensions": [
+          ".jsonata"
+        ],
         "configuration": "./language-configuration.json"
       }
     ],

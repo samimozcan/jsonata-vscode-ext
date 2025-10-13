@@ -1,0 +1,11 @@
+(
+    $function := function($input) {
+        $input & " - processed"
+    };
+
+    $function2 := function($value) {
+        $response := "hello mother"
+    };
+
+    $hello := "Hello, World!"
+)

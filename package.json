@@ -1,0 +1,37 @@
+{
+  "name": "vscode-jsonata",
+  "displayName": "JSONata",
+  "description": "JSONata language support with syntax highlighting and light theme",
+  "version": "0.0.1",
+  "publisher": "your-name",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "jsonata",
+        "aliases": ["JSONata", "jsonata"],
+        "extensions": [".jsonata"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "jsonata",
+        "scopeName": "source.jsonata",
+        "path": "./syntaxes/jsonata.tmLanguage.json"
+      }
+    ],
+    "themes": [
+      {
+        "label": "JSONata Light",
+        "uiTheme": "vs",
+        "path": "./themes/jsonata-light-color-theme.json"
+      }
+    ]
+  }
+}
